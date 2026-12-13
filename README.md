@@ -77,9 +77,9 @@ Outside academics, I enjoy dancing, playing games, meeting new people, and makin
 
 | Project | Screenshots | Status |
 |:---|:---|:---:|
-| **Midterm Lab Task 1** | [View Screenshot](./SCREENSHOTS_OF_OUTCOME/ITE105_MINONCIA_JULIUSANDREI_2DIM.pdf.pdf) | Completed |
-| **Midterm Lab Task 2** | [View Screenshot](./SCREENSHOTS_OF_OUTCOME/ITE105_MINONCIA_JULIUSANDREI_3DIM.pdf.pdf) | Completed |
-| **Midterm Lab Task 3** | [View Screenshot](./SCREENSHOTS_OF_OUTCOME/ITE105_MINONCIA_JULIUSANDREI_JAVAMETHODS.pdf.pdf) | Completed |
+| **Midterm Lab Task 1** | [View Screenshot](./SCREENSHOTS_OF_OUTCOME/2_DIMENSIONAL_PROGRAM_OUTCOME./) | Completed |
+| **Midterm Lab Task 2** | [View Screenshot](./SCREENSHOTS_OF_OUTCOME/3_DIMENSIONAL_PROGRAM_OUTCOME./) | Completed |
+| **Midterm Lab Task 3** | [View Screenshot](./SCREENSHOTS_OF_OUTCOME/JAVA_METHODS_PROGRAM_OUTCOME./) | Completed |
 
 <div align="center">
 

@@ -71,9 +71,9 @@ Here are the laboratory activities, programming exercises, and documentation inc
 
 | Project | Java Source Code | PDF Documentation | Status |
 |:---|:---|:---|:---:|
-| **Midterm Lab Task 1** | [Two-Dimensional Arrays](./twoDim.java) | [View PDF](./ITE105_MINONCIA_JULIUSANDREI_2DIM.pdf.pdf) | Completed |
-| **Midterm Lab Task 2** | [Three-Dimensional Arrays](./ThreeDim.java) | [View PDF](./ITE105_MINONCIA_JULIUSANDREI_3DIM.pdf.pdf) | Completed |
-| **Midterm Lab Task 3** | [Java Methods and Grade Computation](./GradeComputation.java) | [View PDF](./ITE105_MINONCIA_JULIUSANDREI_JAVAMETHODS.pdf.pdf) | Completed |
+| **Midterm Lab Task 1** | [Two-Dimensional Arrays](./twoDim.java) | [View PDF](./PDF_DOCUMENTS/ITE105_MINONCIA_JULIUSANDREI_2DIM.pdf.pdf) | Completed |
+| **Midterm Lab Task 2** | [Three-Dimensional Arrays](./ThreeDim.java) | [View PDF](./PDF_DOCUMENTS/ITE105_MINONCIA_JULIUSANDREI_3DIM.pdf.pdf) | Completed |
+| **Midterm Lab Task 3** | [Java Methods and Grade Computation](./GradeComputation.java) | [View PDF](./PDF_DOCUMENTS/ITE105_MINONCIA_JULIUSANDREI_JAVAMETHODS.pdf.pdf) | Completed |
 
 ---
 

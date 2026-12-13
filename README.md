@@ -23,6 +23,7 @@
 
 ---
 
+
 ## 01. ABOUT ME
 
 Hello! I'm **Julius Andrei M. Minoncia**, an Information Technology student who enjoys exploring technology, learning new programming concepts, and developing my skills.
@@ -31,7 +32,9 @@ This repository serves as my academic portfolio for **ITE105**, showcasing my la
 
 Outside academics, I enjoy dancing, playing games, meeting new people, and making memorable experiences.
 
+
 ---
+
 
 ## 02. WHAT I BELIEVE IN
 
@@ -41,7 +44,9 @@ Outside academics, I enjoy dancing, playing games, meeting new people, and makin
 >
 > Every little blessing counts.
 
+
 ---
+
 
 ## 03. TECHNICAL SKILLS
 
@@ -51,7 +56,9 @@ Outside academics, I enjoy dancing, playing games, meeting new people, and makin
 | HTML5 | Basic web development |
 | GitHub | Source code management and project documentation |
 
+
 ---
+
 
 ## 04. ACADEMIC PROJECTS
 
@@ -61,7 +68,9 @@ Outside academics, I enjoy dancing, playing games, meeting new people, and makin
 | **Midterm Lab Task 2** | [Three-Dimensional Arrays](./ThreeDim.java) | Completed |
 | **Midterm Lab Task 3** | [Java Methods and Grade Computation](./twoDim.java) | Completed |
 
+
 ---
+
 
 ## 04. PDF DOCUMENTS
 
@@ -71,7 +80,9 @@ Outside academics, I enjoy dancing, playing games, meeting new people, and makin
 | **Midterm Lab Task 2** | [View PDF](./PDF_DOCUMENTS/ITE105_MINONCIA_JULIUSANDREI_3DIM.pdf.pdf) | Completed |
 | **Midterm Lab Task 3** | [View PDF](./PDF_DOCUMENTS/ITE105_MINONCIA_JULIUSANDREI_JAVAMETHODS.pdf.pdf) | Completed |
 
+
 ---
+
 
 ## 05. SCREENSHOTS OF OUTPUT
 

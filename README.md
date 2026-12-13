@@ -55,8 +55,6 @@ Outside academics, I enjoy dancing, playing games, meeting new people, and makin
 
 ## 04. Academic Projects
 
-Here are the laboratory activities and exercises included in this repository.
-
 | Project | Description | Status |
 |:---|:---|:---:|
 | **Midterm Lab Task 1** | [Two-Dimensional Arrays](./GradeComputation.java) | Completed |
@@ -65,17 +63,23 @@ Here are the laboratory activities and exercises included in this repository.
 
 ---
 
-## 04. Academic Projects
-
-Here are the laboratory activities, programming exercises, and documentation included in this repository.
+## 04. PDF DOCUMENTS
 
 | Project | PDF Documentation | Status |
-|:---|:---|:---|:---:|
+|:---|:---|:---:|
 | **Midterm Lab Task 1** | [View PDF](./PDF_DOCUMENTS/ITE105_MINONCIA_JULIUSANDREI_2DIM.pdf.pdf) | Completed |
 | **Midterm Lab Task 2** | [View PDF](./PDF_DOCUMENTS/ITE105_MINONCIA_JULIUSANDREI_3DIM.pdf.pdf) | Completed |
 | **Midterm Lab Task 3** | [View PDF](./PDF_DOCUMENTS/ITE105_MINONCIA_JULIUSANDREI_JAVAMETHODS.pdf.pdf) | Completed |
 
 ---
+
+## 05. SCREENSHOTS OF OUTPUT
+
+| Project | Screenshots | Status |
+|:---|:---|:---:|
+| **Midterm Lab Task 1** | [View Screenshot](./SCREENSHOTS_OF_OUTCOME/ITE105_MINONCIA_JULIUSANDREI_2DIM.pdf.pdf) | Completed |
+| **Midterm Lab Task 2** | [View Screenshot](./SCREENSHOTS_OF_OUTCOME/ITE105_MINONCIA_JULIUSANDREI_3DIM.pdf.pdf) | Completed |
+| **Midterm Lab Task 3** | [View Screenshot](./SCREENSHOTS_OF_OUTCOME/ITE105_MINONCIA_JULIUSANDREI_JAVAMETHODS.pdf.pdf) | Completed |
 
 <div align="center">
 

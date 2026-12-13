@@ -23,7 +23,7 @@
 
 ---
 
-## 01. About Me
+## 01. ABOUT ME
 
 Hello! I'm **Julius Andrei M. Minoncia**, an Information Technology student who enjoys exploring technology, learning new programming concepts, and developing my skills.
 
@@ -33,7 +33,7 @@ Outside academics, I enjoy dancing, playing games, meeting new people, and makin
 
 ---
 
-## 02. What I Believe In
+## 02. WHAT I BELIEVE IN
 
 > **No Man is an Island.**
 >
@@ -43,7 +43,7 @@ Outside academics, I enjoy dancing, playing games, meeting new people, and makin
 
 ---
 
-## 03. Technical Skills
+## 03. TECHNICAL SKILLS
 
 | Technology | Description |
 |:---|:---|
@@ -53,7 +53,7 @@ Outside academics, I enjoy dancing, playing games, meeting new people, and makin
 
 ---
 
-## 04. Academic Projects
+## 04. ACADEMIC PROJECTS
 
 | Project | Description | Status |
 |:---|:---|:---:|

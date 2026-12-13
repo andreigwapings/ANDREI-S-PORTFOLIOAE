@@ -63,9 +63,19 @@ Here are the laboratory activities and exercises included in this repository.
 | **Midterm Lab Task 2** | [Three-Dimensional Arrays](./ThreeDim.java) | Completed |
 | **Midterm Lab Task 3** | [Java Methods and Grade Computation](./twoDim.java) | Completed |
 
-
 ---
 
+## 04. Academic Projects
+
+Here are the laboratory activities, programming exercises, and documentation included in this repository.
+
+| Project | Java Source Code | PDF Documentation | Status |
+|:---|:---|:---|:---:|
+| **Midterm Lab Task 1** | [Two-Dimensional Arrays](./twoDim.java) | [View PDF](./ITE105_MINONCIA_JULIUSANDREI_2DIM.pdf.pdf) | Completed |
+| **Midterm Lab Task 2** | [Three-Dimensional Arrays](./ThreeDim.java) | [View PDF](./ITE105_MINONCIA_JULIUSANDREI_3DIM.pdf.pdf) | Completed |
+| **Midterm Lab Task 3** | [Java Methods and Grade Computation](./GradeComputation.java) | [View PDF](./ITE105_MINONCIA_JULIUSANDREI_JAVAMETHODS.pdf.pdf) | Completed |
+
+---
 
 <div align="center">
 

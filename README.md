@@ -64,9 +64,9 @@ Outside academics, I enjoy dancing, playing games, meeting new people, and makin
 
 | Project | Description | Status |
 |:---|:---|:---:|
-| **Midterm Lab Task 1** | [Two-Dimensional Arrays](./GradeComputation.java) | Completed |
+| **Midterm Lab Task 1** | [Two-Dimensional Arrays](./twoDim.java) | Completed |
 | **Midterm Lab Task 2** | [Three-Dimensional Arrays](./ThreeDim.java) | Completed |
-| **Midterm Lab Task 3** | [Java Methods and Grade Computation](./twoDim.java) | Completed |
+| **Midterm Lab Task 3** | [Java Methods and Grade Computation](./javaMethods) | Completed |
 
 
 ---
